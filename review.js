@@ -1,6 +1,6 @@
 const status = document.querySelector("#review-status");
 const content = document.querySelector("#review-content");
-const lightbox = document.querySelector("#lightbox");
+const lightbox = document.querySelector("#review-lightbox");
 const lightboxImage = document.querySelector("#lightbox-image");
 const lightboxCaption = document.querySelector("#lightbox-caption");
 const lightboxClose = document.querySelector("#lightbox-close");
@@ -42,9 +42,7 @@ function safeUrl(value) {
   if (!value || typeof value !== "string") return null;
   try {
     const url = new URL(value, document.baseURI);
-    if (["https:", "http:"].includes(url.protocol)) return url.href;
-    if (url.protocol === "data:" && /^data:image\//i.test(value)) return url.href;
-    return null;
+    return ["https:", "http:"].includes(url.protocol) ? url.href : null;
   } catch {
     return null;
   }
@@ -145,26 +143,40 @@ async function shareReview(game, shareLabel) {
   setTimeout(() => { shareLabel.textContent = defaultLabel; }, 2000);
 }
 
+function finishLightboxClose() {
+  document.body.classList.remove("lightbox-open");
+  lightboxImage?.removeAttribute("src");
+  if (lightboxCaption) lightboxCaption.textContent = "";
+  const trigger = lastLightboxTrigger;
+  lastLightboxTrigger = null;
+  if (trigger && document.contains(trigger)) {
+    trigger.focus({ preventScroll: true });
+  }
+}
+
 function openLightbox(shot, trigger) {
   if (!lightbox || !lightboxImage) return;
   lastLightboxTrigger = trigger || document.activeElement;
   lightboxImage.src = shot.src;
   lightboxImage.alt = shot.caption || "";
   if (lightboxCaption) lightboxCaption.textContent = shot.caption || "";
-  lightbox.hidden = false;
   document.body.classList.add("lightbox-open");
+  if (typeof lightbox.showModal === "function") {
+    if (!lightbox.open) lightbox.showModal();
+  } else {
+    lightbox.setAttribute("open", "");
+  }
   lightboxClose?.focus({ preventScroll: true });
 }
 
 function closeLightbox() {
-  if (!lightbox || lightbox.hidden) return;
-  lightbox.hidden = true;
-  document.body.classList.remove("lightbox-open");
-  lightboxImage?.removeAttribute("src");
-  if (lastLightboxTrigger && document.contains(lastLightboxTrigger)) {
-    lastLightboxTrigger.focus({ preventScroll: true });
+  if (!lightbox || !lightbox.open) return;
+  if (typeof lightbox.close === "function") {
+    lightbox.close();
+  } else {
+    lightbox.removeAttribute("open");
+    finishLightboxClose();
   }
-  lastLightboxTrigger = null;
 }
 
 function setupLightbox() {
@@ -173,11 +185,7 @@ function setupLightbox() {
   lightbox.addEventListener("click", (event) => {
     if (event.target === lightbox) closeLightbox();
   });
-  const onKeyDown = (event) => {
-    if (event.key === "Escape") closeLightbox();
-  };
-  document.addEventListener("keydown", onKeyDown);
-  window.addEventListener("keydown", onKeyDown);
+  lightbox.addEventListener("close", finishLightboxClose);
 }
 
 function creatorCredit(game) {
@@ -239,11 +247,18 @@ function createPlayLink(game, labelText = "Main Sekarang") {
   return play;
 }
 
-function sectionHeading(eyebrow, title) {
+function sectionHeading(title) {
   const heading = make("div", "section-heading");
-  if (eyebrow) heading.append(make("p", "eyebrow", eyebrow));
   heading.append(make("h2", "", title));
   return heading;
+}
+
+function renderVerdict(review) {
+  const verdict = textOf(review.verdict);
+  if (!verdict) return null;
+  const quote = make("blockquote", "review-verdict");
+  quote.append(make("p", "", verdict));
+  return quote;
 }
 
 function renderHero(game, review) {
@@ -302,20 +317,34 @@ function renderGallery(game, review, slug) {
   if (!shots.length) return null;
   const section = make("section", "review-section review-gallery");
   section.setAttribute("aria-label", `Screenshot ${game.title}`);
-  section.append(sectionHeading("Lihat dulu", "Screenshot"));
+  section.append(sectionHeading("Screenshot"));
 
   const main = make("figure", "gallery-main");
   const stage = make("button", "gallery-stage");
   stage.type = "button";
+  stage.setAttribute("aria-label", "Perbesar screenshot");
+  stage.setAttribute("aria-haspopup", "dialog");
   const mainImage = make("img", "gallery-main-image");
   mainImage.alt = "";
   mainImage.decoding = "async";
   mainImage.loading = "eager";
+  const imageFallback = make("span", "gallery-image-fallback", "Screenshot belum bisa dimuat.");
+  imageFallback.hidden = true;
+  mainImage.addEventListener("load", () => {
+    mainImage.hidden = false;
+    imageFallback.hidden = true;
+  });
+  mainImage.addEventListener("error", () => {
+    mainImage.hidden = true;
+    imageFallback.hidden = false;
+  });
+  stage.append(mainImage, imageFallback);
+  const footer = make("figcaption", "gallery-footer");
+  const caption = make("span", "gallery-caption");
   const hint = make("span", "gallery-zoom-hint");
   hint.append(iconSpan("zoom"), make("span", "", "Klik buat zoom"));
-  stage.append(mainImage, hint);
-  const caption = make("figcaption", "gallery-caption");
-  main.append(stage, caption);
+  footer.append(caption, hint);
+  main.append(stage, footer);
   section.append(main);
 
   const thumbs = make("div", "gallery-thumbs");
@@ -326,6 +355,8 @@ function renderGallery(game, review, slug) {
   const show = (index) => {
     activeIndex = Math.max(0, Math.min(shots.length - 1, index));
     const shot = shots[activeIndex];
+    mainImage.hidden = false;
+    imageFallback.hidden = true;
     mainImage.src = shot.resolved;
     mainImage.alt = `${game.title} — ${shot.caption}`;
     caption.textContent = shot.caption;
@@ -362,17 +393,11 @@ function renderGallery(game, review, slug) {
 }
 
 function renderVibe(review) {
-  const verdict = textOf(review.verdict);
   const summary = textOf(review.summary);
   const loop = textOf(review.gameplayLoop ?? review.gameplay_loop ?? review.loop);
-  if (!verdict && !summary && !loop) return null;
+  if (!summary && !loop) return null;
   const section = make("section", "review-section review-vibe");
-  section.append(sectionHeading("Kesan pertama", "Vibe & Cara Main"));
-  if (verdict) {
-    const quote = make("blockquote", "review-verdict");
-    quote.append(make("p", "", verdict));
-    section.append(quote);
-  }
+  section.append(sectionHeading("Vibe & Cara Main"));
   if (summary) {
     for (const para of summary.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)) {
       section.append(make("p", "review-summary", para));
@@ -394,7 +419,7 @@ function renderProsCons(review) {
   const cons = listOf(review.cons);
   if (!pros.length && !cons.length) return null;
   const section = make("section", "review-section review-tradeoffs");
-  section.append(sectionHeading("Plus minus", "Kelebihan vs Kekurangan"));
+  section.append(sectionHeading("Kelebihan vs Kekurangan"));
   const grid = make("div", "proscons-grid");
   const buildCard = (kind, title, items, iconName) => {
     const card = make("div", `tradeoff-card ${kind}-card`);
@@ -425,7 +450,7 @@ function renderDevice(review) {
   const notes = textOf(device.notes ?? device.note);
   if (!mobile && !desktop && !notes) return null;
   const section = make("section", "review-section review-device");
-  section.append(sectionHeading("Tes perangkat", "Tes HP vs Laptop"));
+  section.append(sectionHeading("Tes HP vs Laptop"));
   const panel = make("div", "device-panel");
   const grid = make("div", "device-grid");
   const buildCard = (kind, iconName, label, value) => {
@@ -448,7 +473,7 @@ function renderBestFor(review) {
   const bestFor = textOf(review.bestFor ?? review.best_for);
   if (!bestFor) return null;
   const section = make("section", "review-section review-bestfor");
-  section.append(sectionHeading("Sebelum main", "Cocok buat siapa"));
+  section.append(sectionHeading("Cocok buat siapa"));
   const callout = make("div", "bestfor-callout");
   const mark = make("span", "bestfor-mark", "“");
   mark.setAttribute("aria-hidden", "true");
@@ -472,7 +497,7 @@ function renderOthers(excludeSlug, games, reviews) {
   if (!entries.length) return null;
   const picks = entries.slice(0, 3);
   const section = make("section", "review-section review-others");
-  section.append(sectionHeading("Jelajahi lagi", "Game Lain yang Sudah Direview"));
+  section.append(sectionHeading("Game Lain yang Sudah Direview"));
   const grid = make("div", "others-grid");
   for (const game of picks) {
     const card = make("a", "other-card");
@@ -542,6 +567,8 @@ function render(page) {
   const fragment = document.createDocumentFragment();
   if (page.review && page.game) {
     fragment.append(renderHero(page.game, page.review));
+    const verdict = renderVerdict(page.review);
+    if (verdict) fragment.append(verdict);
     for (const section of [
       renderGallery(page.game, page.review, page.game.slug),
       renderVibe(page.review),

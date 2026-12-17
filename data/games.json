@@ -14,10 +14,6 @@
       "Simulasi"
     ],
     "mobileReady": true,
-    "aiTools": [
-      "Claude"
-    ],
-    "aiAssisted": true,
     "inHouse": false,
     "tipUrl": null,
     "thumbnail": "https://lifeofsalaryman.com/icons/og-image.png",
@@ -41,8 +37,6 @@
       "Strategi"
     ],
     "mobileReady": true,
-    "aiTools": [],
-    "aiAssisted": true,
     "inHouse": true,
     "tipUrl": null,
     "thumbnail": "./games/pesangon/assets/backgrounds/bg-kampung-night.jpg",
@@ -65,8 +59,6 @@
       "Arcade"
     ],
     "mobileReady": true,
-    "aiTools": [],
-    "aiAssisted": true,
     "inHouse": false,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI5ODc3Mjg1LnBuZw==/original/XEJA5D.png",
@@ -89,8 +81,6 @@
       "Puzzle"
     ],
     "mobileReady": true,
-    "aiTools": [],
-    "aiAssisted": true,
     "inHouse": false,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzMyMTMzMjY4LnBuZw==/original/iQAADh.png",
@@ -113,13 +103,80 @@
       "Strategi"
     ],
     "mobileReady": true,
-    "aiTools": [],
-    "aiAssisted": true,
     "inHouse": false,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4NjkzODc3LnBuZw==/original/yX31Nm.png",
     "featured": false,
     "addedAt": "2026-12-16",
+    "status": "listed"
+  },
+  {
+    "id": "gambreng-royale",
+    "slug": "gambreng-royale",
+    "title": "Gambreng Royale",
+    "tagline": "Gunting-batu-kertas battle royale 12 tangan: kejar yang lo kalahin, kabur dari yang ngalahin.",
+    "creatorName": "Aryo",
+    "creatorThreads": "@pixelcadet",
+    "creatorUrl": null,
+    "sourceUrl": "https://www.threads.com/@pixelcadet/post/DhB728cjSt7",
+    "playUrl": "https://www.asdf-studio.com/gambreng",
+    "embedMode": "link",
+    "genres": [
+      "Arcade",
+      "Multiplayer"
+    ],
+    "mobileReady": true,
+    "inHouse": false,
+    "tipUrl": null,
+    "thumbnail": "https://gambreng-royale.pages.dev/icons/og.png?v=2",
+    "featured": false,
+    "addedAt": "2026-12-17",
+    "status": "listed"
+  },
+  {
+    "id": "seandainya",
+    "slug": "seandainya",
+    "title": "Seandainya",
+    "tagline": "Jalani hidup dari lahir sampai tua, dari SPMB sampai mudik, lalu wariskan ke generasi berikutnya.",
+    "creatorName": "Seandainya",
+    "creatorThreads": "@seandainya.game",
+    "creatorUrl": null,
+    "sourceUrl": "https://www.threads.com/@pixelcadet/post/DhB728cjSt7",
+    "playUrl": "https://seandainya.obscur4.online/",
+    "embedMode": "link",
+    "genres": [
+      "Simulasi",
+      "Cerita"
+    ],
+    "mobileReady": true,
+    "inHouse": false,
+    "tipUrl": null,
+    "thumbnail": "https://seandainya.obscur4.online/og.png",
+    "featured": false,
+    "addedAt": "2026-12-17",
+    "status": "listed"
+  },
+  {
+    "id": "buset-games",
+    "slug": "buset-games",
+    "title": "BUSET GAMES",
+    "tagline": "Satu layar jadi panggung, HP tiap orang jadi stik. Mini-game lawak buat mabar minimal dua orang.",
+    "creatorName": "BUSET GAMES",
+    "creatorThreads": "@bapak2sidequest",
+    "creatorUrl": null,
+    "sourceUrl": "https://www.threads.com/@pixelcadet/post/DhB728cjSt7",
+    "playUrl": "https://www.busetgames.com/",
+    "embedMode": "link",
+    "genres": [
+      "Party",
+      "Multiplayer"
+    ],
+    "mobileReady": true,
+    "inHouse": false,
+    "tipUrl": null,
+    "thumbnail": "https://www.busetgames.com/og-default.png",
+    "featured": false,
+    "addedAt": "2026-12-17",
     "status": "listed"
   }
 ]

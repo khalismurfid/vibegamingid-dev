@@ -295,9 +295,6 @@ function showEdition() {
   }
   if (picks.every((pick) => pick.hidden)) return;
   edition.hidden = false;
-  const browse = find("#hero-browse");
-  browse.href = "#drop-01";
-  browse.querySelector("span").textContent = "Lihat pilihan minggu ini";
 }
 
 function showSpotlight() {
@@ -374,9 +371,12 @@ async function loadCatalog() {
     const featured = games.find((game) => game.featured && !game.inHouse);
     if (featured) {
       find("#featured-title").textContent = featured.title;
+      const note = find("#featured-note");
+      if (note && featured.tagline) note.textContent = featured.tagline;
       const play = find("#featured-play");
       play.href = featured.playUrl;
       play.dataset.game = featured.id;
+      play.setAttribute("aria-label", `Mainkan ${featured.title} di tab baru`);
       find("#featured").hidden = false;
     }
     setupListeners();

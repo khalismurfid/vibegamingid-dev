@@ -30,8 +30,20 @@ const creatorLabels = {
   claim: "Nama kamu atau tim",
   remove: "Nama kamu (opsional)"
 };
+const requiredMessages = {
+  title: "Isi judul game dulu.",
+  url: "Isi link buat main dulu.",
+  creator: "Isi nama kamu atau tim dulu."
+};
+const editableNames = ["title", "url", "creator", "profile", "genres", "tip", "notes"];
 
 contactStatus.hidden = Boolean(contact);
+
+function clearValidation() {
+  for (const name of editableNames) {
+    fields[name]?.setCustomValidity?.("");
+  }
+}
 
 function hideDraft() {
   draft.hidden = true;
@@ -50,6 +62,7 @@ function updateRequest() {
   for (const input of metadata.querySelectorAll("input")) {
     input.disabled = kind !== "submit";
   }
+  clearValidation();
   hideDraft();
 }
 
@@ -62,18 +75,39 @@ for (const button of document.querySelectorAll("[data-request]")) {
 }
 
 fields.kind.addEventListener("change", updateRequest);
-form.addEventListener("input", hideDraft);
+form.addEventListener("input", (event) => {
+  event.target?.setCustomValidity?.("");
+  hideDraft();
+});
+
+function requiredFields() {
+  const names = ["title"];
+  if (fields.kind.value === "submit") names.push("url");
+  if (fields.kind.value !== "remove") names.push("creator");
+  return names;
+}
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   const data = new FormData(form);
+  clearValidation();
+  for (const name of requiredFields()) {
+    if (!String(data.get(name) ?? "").trim()) {
+      const field = fields[name];
+      field.setCustomValidity(requiredMessages[name]);
+      field.reportValidity();
+      field.focus();
+      return;
+    }
+  }
+
   const subject = `Vibe Gaming ID — ${requestTitles[data.get("kind")]}`;
   const labels = [
     ["title", "Judul"], ["url", "Link game"], ["creator", "Kreator"], ["profile", "Profil"], ["genres", "Genre"],
     ["tip", "Link dukungan"], ["notes", "Catatan"]
   ];
   const lines = labels.flatMap(([name, label]) => {
-    const value = data.get(name)?.trim();
+    const value = String(data.get(name) ?? "").trim();
     return value ? [`${label}: ${value}`] : [];
   });
 
@@ -83,8 +117,8 @@ form.addEventListener("submit", (event) => {
     email.href = `mailto:${contact}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\r\n"))}`;
   }
   draftInfo.textContent = contact
-    ? "Drafnya siap. Buka email buat kirim ke kami."
-    : "Drafnya siap. Salin kalau mau disimpan.";
+    ? "Draf email siap. Cek dulu, lalu buka email buat kirim ke kami."
+    : "Draf siap. Salin dan simpan buat dikirim ke kami.";
   draft.hidden = false;
   draftText.focus();
 });

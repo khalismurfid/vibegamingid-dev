@@ -57,8 +57,8 @@
 
     <section class="creator-panel" aria-labelledby="request-title">
       <h2 id="request-title">Kirim game</h2>
-      <p id="contact-status">Untuk sekarang, kamu bisa bikin dan salin draf di sini. Kami belum buka pengiriman.</p>
-      <form id="form-kreator" class="creator-form">
+      <p id="contact-status">Isi formnya, lalu kami siapkan draf email yang bisa kamu kirim ke kami.</p>
+      <form id="form-kreator" class="creator-form" method="get" action="./kreator.html">
         <label>Kamu mau apa?
           <select name="kind">
             <option value="submit">Kirim game baru</option>
@@ -75,10 +75,10 @@
           <label>Link dukung kreator (opsional)<input name="tip" type="url" placeholder="https://…" pattern="https?://.+" maxlength="240"></label>
         </div>
         <label id="notes-field"><span>Ada yang mau ditambahin? (opsional)</span><textarea name="notes" rows="3" maxlength="280"></textarea></label>
-        <button class="button button-primary" type="submit">Bikin draf</button>
+        <button class="button button-primary" type="submit">Siapkan draf email</button>
         <div id="draft" class="draft" hidden>
           <p id="draft-info"></p>
-          <label>Draf kamu<textarea id="draft-text" rows="5" readonly></textarea></label>
+          <label>Draf email kamu<textarea id="draft-text" rows="5" readonly></textarea></label>
           <div class="draft-actions">
             <button id="copy-draft" class="button button-outline" type="button">Salin draf</button>
             <a id="email-draft" class="button button-primary" hidden>Buka email</a>
@@ -86,6 +86,9 @@
           <p id="copy-status" role="status"></p>
         </div>
       </form>
+      <noscript>
+        <p class="creator-noscript">JavaScript lagi nonaktif. Isi form di atas tetap aman, atau kirim detail game langsung lewat email ke <a href="mailto:khalismurfid@gmail.com?subject=Kirim%20game%20baru%20%E2%80%94%20Vibe%20Gaming%20ID">khalismurfid@gmail.com</a>.</p>
+      </noscript>
     </section>
   </main>
 
