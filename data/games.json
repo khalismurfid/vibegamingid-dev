@@ -3,7 +3,7 @@
     "id": "life-of-salaryman",
     "slug": "life-of-salaryman",
     "title": "Life of Salaryman",
-    "tagline": "Lamar kerja, hadapi bos baru, dan bertahan sampai gajian di kantor Jakarta.",
+    "tagline": "Mulai kerja di Jakarta, atur tugas yang datang, dan bertahan sampai gajian pertama.",
     "creatorName": "Mahran",
     "creatorThreads": "@idnaffahamran",
     "creatorUrl": null,
@@ -172,6 +172,7 @@
       "Multiplayer"
     ],
     "mobileReady": true,
+    "needsSharedScreen": true,
     "inHouse": false,
     "tipUrl": null,
     "thumbnail": "https://www.busetgames.com/og-default.png",

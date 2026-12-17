@@ -111,16 +111,16 @@ function createCard(game) {
   const tags = card.querySelector(".card-tags");
   for (const label of game.genres) tag(tags, label);
   const [mobileLabel, mobileClass] = mobileLabels[game.mobileReady ?? null];
-  tag(tags, mobileLabel, mobileClass);
+  tag(tags, game.needsSharedScreen ? "Perlu layar bersama" : mobileLabel,
+    game.needsSharedScreen ? "tag-shared-screen" : mobileClass);
   if (game.inHouse) tag(tags, "Buatan Vibe Gaming ID", "tag-inhouse");
   const review = reviews[game.slug];
   if (review && typeof review === "object" && !Array.isArray(review)) {
-    tag(tags, "Direview", "tag-reviewed");
     const reviewLink = document.createElement("a");
     reviewLink.className = "review-link";
     reviewLink.href = `./review.html?game=${encodeURIComponent(game.slug)}`;
-    reviewLink.textContent = "Review";
-    reviewLink.setAttribute("aria-label", `Baca review ${game.title}`);
+    reviewLink.textContent = "Ulasan";
+    reviewLink.setAttribute("aria-label", `Baca ulasan ${game.title}`);
     card.querySelector(".card-actions").prepend(reviewLink);
   }
 
@@ -129,7 +129,7 @@ function createCard(game) {
   const creatorUrl = handle
     ? `https://www.threads.com/@${encodeURIComponent(handle)}`
     : webUrl(game.creatorUrl);
-  const credit = handle ? `@${handle}` : game.creatorName;
+  const credit = game.creatorName || (handle ? `@${handle}` : "");
   if (creatorUrl) {
     const link = document.createElement("a");
     link.href = creatorUrl;
@@ -233,7 +233,7 @@ function render() {
   const entries = sort === "random" ? shuffled : games;
   visibleGames = entries.filter((game) => (
     (!genre || game.genres.includes(genre)) &&
-    (!controls.mobile.checked || game.mobileReady === true) &&
+    (!controls.mobile.checked || (game.mobileReady === true && !game.needsSharedScreen)) &&
     (!query || game.searchIndex.includes(query))
   ));
   if (sort === "favorites") {
@@ -318,6 +318,34 @@ function onPlayClick(event) {
   if (game) track(game, link.dataset.trackSource);
 }
 
+function showFeatured(game) {
+  find("#featured-title").textContent = game.title;
+  find("#featured-note").textContent = game.tagline;
+  find("#featured-creator").textContent = game.creatorName;
+  find("#featured-device").textContent = game.needsSharedScreen
+    ? "Perlu layar bersama"
+    : mobileLabels[game.mobileReady ?? null][0];
+  const play = find("#featured-play");
+  play.href = game.playUrl;
+  play.dataset.game = game.id;
+  play.setAttribute("aria-label", `Mainkan ${game.title} di tab baru`);
+
+  const review = find("#featured-review");
+  if (reviews[game.slug]) {
+    review.href = `./review.html?game=${encodeURIComponent(game.slug)}`;
+    review.hidden = false;
+  }
+  const thumbnail = webUrl(game.thumbnail);
+  if (thumbnail) {
+    const art = find(".feature-art");
+    const image = find("#featured-image");
+    image.addEventListener("error", () => { art.hidden = true; }, { once: true });
+    image.src = thumbnail;
+    art.hidden = false;
+  }
+  find("#featured").hidden = false;
+}
+
 function setupListeners() {
   if (listenersReady) return;
   listenersReady = true;
@@ -369,16 +397,7 @@ async function loadCatalog() {
       .sort(compareRank);
     shuffled = shuffle(games);
     const featured = games.find((game) => game.featured && !game.inHouse);
-    if (featured) {
-      find("#featured-title").textContent = featured.title;
-      const note = find("#featured-note");
-      if (note && featured.tagline) note.textContent = featured.tagline;
-      const play = find("#featured-play");
-      play.href = featured.playUrl;
-      play.dataset.game = featured.id;
-      play.setAttribute("aria-label", `Mainkan ${featured.title} di tab baru`);
-      find("#featured").hidden = false;
-    }
+    if (featured) showFeatured(featured);
     setupListeners();
     setupGenres();
     showEdition();
