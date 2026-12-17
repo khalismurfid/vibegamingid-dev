@@ -1,0 +1,233 @@
+{
+  "life-of-salaryman": {
+    "reviewedAt": "2026-12-17",
+    "verdict": "Simulasi budak korporat Jakarta yang lucu di luar, tapi pas masuk hari Kamis dan muncul notif 'Meaning -1: There was nothing to be proud of today', rasanya agak nusuk juga.",
+    "summary": "Pas pertama kali buka di HP, Life of Salaryman langsung kelihatan niat banget: layar judulnya kayak meja kerja dari atas dengan sticky notes sama kalender, terus begitu mulai lo disambut panel comic cat air pas anak baru nerima berkas dari atasan berwajah datar. Habis itu layarnya berubah jadi kantor pixel art portrait yang rame tapi rapi. Campuran comic cat air buat cutscene dan pixel art buat meja kerja bikin mood-nya unik parah.\n\nYang bikin relate bukan cuma visualnya, tapi sistem stat-nya yang agak nyelekit. Selain jam kerja (8 jam per hari) dan duit kas (awal mulai cuma pegang Rp700.000 sambil nunggu gajian di Week 4), lo punya bar energi, kesehatan, sama 'Meaning'. Pas Senin disapa tim, muncul 'Meaning +2: the team said hello'. Tapi pas Kamis dateng dan kerjaan cuma numpuk tanpa hal yang dibanggain, keluar tulisan merah 'Meaning -1: There was nothing to be proud of today'. Jujur, itu kayak ditampar realita korporat versi pixel art.\n\nSecara struktur, ini bukan game 5 menit tamat. Karena gajian baru datang di minggu ke-4, sesi gue sampai Kamis Week 1 aja udah penuh banget sama revisi dan titipan divisi lain. Enaknya ada autosave tiap pagi di browser, jadi emang didesain buat dicicil beberapa hari ketimbang dikebut sekali duduk.",
+    "gameplayLoop": "Loop hariannya berasa kayak ngatur to-do list kantor beneran. Tiap pagi lo mulai jam 09:00 dengan 8 slot jam kerja, lalu milih tugas dari tab Inbox buat dikerjain: mulai dari hal kecil kayak 'Read the team SOP (1 hr)' sampai 'Weekly sales recap (3 hr)' dari Boss atau 'Employee forms, all of them' dari HR. Tiap tugas jelas banget nunjukin durasi jam, deadline (TODAY / TOMORROW / FRI), dan siapa yang ngasih.\n\nMakin masuk tengah minggu, friksinya mulai kerasa nyata. Di hari Kamis aja tiba-tiba tiga tugas jatuh tempo barengan di hari yang sama: 'Present the deck on Thursday (2 hr)' yang ditandain label biru 'BOSS SEES', 'Revision: Data for Finance (2 hr)' dari Boss juga, plus lemparan 'Enter 200 rows into the system (4 hr)' dari divisi lain. Totalnya udah 8 jam pas, belum lagi notif masuk di tombol Phone (ada badge merah angka 3) yang bikin lo harus milih mana yang diprioritasin dan mana yang rela di-skip sebelum klik 'Go home'.\n\nKarena tempo satu bulan (4 minggu) itu lumayan panjang, gue sendiri baru nyicipin sampai pertengahan Week 1 di sesi test ini, belum sampai tembus Payday Week 4. Tapi dari 4 hari pertama aja udah kebaca kalau tantangan utamanya bukan cuma kelar semua tugas, melainkan jaga kewarasan dan bar Meaning biar gak burnout duluan sebelum gajian.",
+    "pros": [
+      "Kombinasi panel comic cat air buat momen cerita dan pixel art kantor buat layar harian kelihatan punya identitas kuat, bukan template generik.",
+      "Sistem tugasnya kerasa realistis banget: ada label 'BOSS SEES' buat kerjaan yang kelihatan bos, sementara tugas titipan divisi lain makan 4 jam sendiri.",
+      "Notif kecil kayak 'Meaning +2' dan 'Meaning -1: There was nothing to be proud of today' sukses bikin game kantoran ini kerasa punya jiwa dan humor gelap yang ngena.",
+      "Layout portrait-nya emang lahir buat HP: tombol Inbox, Done, Phone, sama Go home gede di bawah dan gampang dijangkau satu jempol.",
+      "Autosave jalan otomatis tiap pagi di browser dan ada opsi ganti bahasa ke Bahasa Indonesia di menu utama."
+    ],
+    "cons": [
+      "Default bahasanya masih Inggris pas pertama dibuka, jadi kalau mau Bahasa Indonesia harus ganti manual dulu di menu.",
+      "Satu run penuh sampai Payday Week 4 lumayan panjang buat sekali duduk, jadi buat yang nyari arcade instan 3 menit bisa kerasa terlalu pelan.",
+      "Kalau dimainin di laptop, kanvas portrait-nya kelihatan sempit di tengah dengan ruang kosong lebar di kiri-kanan.",
+      "Banyak tugas berupa daftar teks yang harus di-scroll, jadi pas lagi malas baca bisa kerasa agak kayak kerja beneran (ironis, tapi emang begitu)."
+    ],
+    "bestFor": "Wajib coba buat lo yang lagi jadi budak korporat atau baru masuk kerja dan pengen ngetawain drama deadline kantor lewat HP sambil naik KRL. Skip dulu kalau pulang kerja lo udah capek lihat to-do list dan lagi pengen game aksi tanpa baca teks.",
+    "deviceVerdict": {
+      "mobile": "Asli enak di HP (portrait, satu jempol)",
+      "desktop": "Jalan lancar, tapi kanvas sempit di tengah",
+      "notes": "Ini salah satu game yang beneran lebih enak dimainin di HP ketimbang laptop. Layar portrait-nya pas banget, tombol Inbox, Done, Phone, dan Go home nyaman dipencet jempol, dan daftar tugasnya tinggal di-scroll. Loading awalnya sekitar 10 detikan, habis itu smooth. Di laptop juga aman, cuman kanan-kirinya kosong lebar karena formatnya vertikal."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/life-of-salaryman/01-start.png",
+        "caption": "Menu awal di HP: bisa mulai dari job hunt, langsung skip ke meja kerja, atau pilih Offer A vs Offer B."
+      },
+      {
+        "src": "./assets/reviews/life-of-salaryman/02-comic.png",
+        "caption": "Cutscene comic cat air pas hari pertama masuk kantor dan langsung disambut tatapan datar atasan."
+      },
+      {
+        "src": "./assets/reviews/life-of-salaryman/03-desk.png",
+        "caption": "Hari Senin jam 10:00, kas masih Rp700.000 sambil nunggu gajian Week 4, dan muncul notif 'Meaning +2' pas tim nyapa."
+      },
+      {
+        "src": "./assets/reviews/life-of-salaryman/04-midweek.png",
+        "caption": "Masuk Kamis mulai chaos: presentasi 'BOSS SEES', revisi Finance, lemparan 200 rows divisi lain, plus notif nyelekit 'Meaning -1'."
+      }
+    ]
+  },
+  "pesangon": {
+    "reviewedAt": "2026-12-17",
+    "verdict": "Simulasi 30 hari setelah PHK yang bikin gue ngerem jajan, tidur siang demi +8 energi, dan lega setengah mati pas struk akhir keluar Grade S.",
+    "summary": "Layar judulnya langsung nampilin kamar kos malam dengan lampu telanjang, kipas jadul, dan meja belajar sempit, terus ada tulisan 'Jakarta · Setelah PHK'. Di HP tampilannya rapi banget dan judul 'Pesangon' gede utuh, jadi gue udah kena vibes-nya sebelum mulai. Begitu tekan 'Mulai Bulan 1', gue dibawa ke Hari 1 dan disuruh milih tempat tinggal pakai kas Rp4.930.000: Kos Duren Sawit Rp1.400.000 (75 menit ke pusat, tanpa AC, Wi-Fi tanpa batas), Kos Cikini Rp2.200.000 (AC, Wi-Fi 20 GB), atau Studio Karet Rp4.500.000. Gue ambil Duren Sawit yang paling murah, sisa kas tinggal Rp3.530.000, dan dari situ drama 30 hari dimulai.\n\nRitme hariannya kebagi jadi Pagi, Siang, Malam, dan tiap blok cuma bisa satu kegiatan. Gue sempat nyusun portofolio dua blok di hari pertama, hari kedua langsung disambut tawaran kerja palsu yang minta biaya seragam Rp150.000 (auto gue tolak dan laporin), lalu hari kelima Pak Hendra dari kedai kopi nawarin proyek kasir QR. Hari keenam gue milih jujur soal PHK ke keluarga dan teman dekat, hari ketujuh beli paket gizi bazar Rp60.000 terus nekat coba narik ojol seharian di hari Minggu. Puncaknya hari kesembilan: panggilan psikotes dan interview, gue datang on-site pakai ongkos Rp60.000, dan langsung dapat surat penawaran Backend Developer mulai Bulan 2 dengan gaji Rp8.400.000 per bulan. Setelah itu drama Ibu tetap jalan: hari ke-12 Ibu butuh cek lab dan resep tambahan, gue kirim penuh Rp500.000 sampai Target H30 sempat minus Rp20.200.\n\nBulan pertama ditutup dengan drama khas tanggal tua: hari ke-21 ikut event ojol kolektif malah dapet Rp350.000, hari ke-22 kasir Pak Hendra dilunasi Rp550.000, hari ke-24 reimbursement sisa cuti kantor lama cair Rp280.000, eh hari ke-25 layar HP retak dan gue bayar servis konter darurat Rp200.000. Hari ke-27 energi tinggal 11%, token listrik 6 kWh, jadi gue pindah ke Hemat Ekstrem tiga hari terakhir sambil nunggu tutup buku. Pas Hari ke-30 nekan 'Tutup bulan, lihat struk', layarnya nongolin 'LULUS BULAN 1 + DAPAT KERJA BARU!': kas akhir Rp3.953.900, sisa setelah perpanjang Duren Sawit Rp2.553.900, utang pinjol dan pinjaman kenalan dua-duanya Rp0. Struk lengkapnya Grade S dengan kerja harian 16 kali (bersih Rp1.265.000), tugas lepas 10 kali, ojol 1 kali, total makan 30 hari Rp1.100.000 (Warteg 27 hari, Hemat 3 hari), jajan kopi 0 kali, 2 kejutan mendadak dihadapi, plus 7 dari 9 lencana termasuk Jalur Cepat HRD dan Anak Berbakti. Buat game browser lokal, ending ini kerasa pantas didapetin.",
+    "gameplayLoop": "Inti gameplay-nya manajemen tiga blok waktu plus energi yang tipis. Tiap pagi lo lihat tab Kerja, Karier, dan Hidup & Kas; habis milih aksi, hasilnya muncul dalam kotak kecil plus pil perubahan kas/energi/mood, lalu lanjut ke Siang dan Malam. Energi nggak otomatis penuh tiap bangun: tidur siang cuma nambah +8 (+10 kalau akhir pekan), istirahat malam +5, telepon Ibu nol energi tapi nambah +2 mood dan +2 keluarga. Makan dipotong tiap malam (Warteg Standar Rp40.000, Hemat Ekstrem Rp20.000, Bergizi Rp70.000), token listrik mulai dari 22 kWh dan terus turun tiap hari plus tiap tugas lepas, dan cuaca (hujan atau panas 35°C) ikut ngubah suasana scene.\n\nPilihan kerjanya banyak dan angkanya kebaca di kartu, jadi gampang buat hitung-hitungan sendiri. Di tab Kerja ada tiga tawaran kerja harian sekitar yang gonta-ganti tiap hari: Bantu jaga warung Rp60.000 (15 energi), Bantu anak belajar Rp75.000 (13 energi), Bantu pembukuan digital Rp85.000 plus progres karier, Rapikan katalog toko daring sampai Rp95.000, dan Bantu persiapan acara warga Rp100.000 pas pasar lagi ramai. Tugas lepas di laptop cair Rp75.000 sampai Rp95.000 per blok dengan biaya energi 11, dan gue sempat coba 'Narik ojol seharian' di hari Minggu pakai sewa harian: perkiraannya -Rp20.000 sampai +Rp95.000, untung kena bonus akhir pekan jadi bersih +Rp70.000. Di tab Karier gue sempat kirim lamaran lewat daftar lowongan sampingan di hari ke-3, nyusun portofolio dua blok sampai statusnya 'siap' (+5% peluang interview), lalu ngerjain proyek Pak Hendra dan revisi struk WA-nya di tempat yang sama.\n\nYang bikin loop-nya nggak gampang bosan adalah event dan arc-nya nyambung terus. Kartu pesan masuknya pake format chat lengkap sama jam (08.15 WIB), dari HRD, Pak Hendra, Ibu, sampai konter servis HP, dan pilihan yang nggak kepenuhi syarat langsung redup dengan alasan jelas kayak 'Ongkos atau energi belum cukup, coba istirahat'. Mulai pertengahan bulan tekanan energi kerasa parah: hari ke-16 energi 21%, hari ke-17 16%, hari ke-18 9%, jadi ritme gue berubah jadi tidur pagi, kerja sore, istirahat malam. Di hari ke-27 energi sempat 11%, token tinggal 6 kWh, dan gue putuskan makan Hemat Ekstrem tiga hari lalu balik Warteg di hari ke-30. Ada tombol 'Mode cepat' dan 'Rencana & Ibu' di atas buat ngatur ritme dan kiriman Ibu, plus struk akhir ngasih kode main 16 yang bisa dipakai ulang atau dicoba dengan 'Skenario lain' (Tabungan tipis, Bawa motor lama) buat nyari ending yang lebih efisien.",
+    "pros": [
+      "Ilustrasi watercolor-nya hidup banget. Kamar Duren Sawit tanpa AC kelihatan gerah pas cuaca ditulis 'Panas 35°C', karakter Dimas ganti pose sesuai kegiatan (Tugas lepas di meja, Bantu jaga warung, tidur siang), dan scene-nya kasih label kecil kayak '+5 Energi' atau '-Rp40.000'.",
+      "Kerja hariannya banyak dan angkanya masuk akal: Bantu jaga warung Rp60.000, Bantu anak belajar Rp75.000, Bantu pembukuan digital Rp85.000 plus progres karier, Rapikan katalog toko daring sampai Rp95.000, Bantu persiapan acara warga Rp100.000. Tugas lepas di laptop konsisten cair Rp75.000 sampai Rp95.000, dan ojol akhir pekan pakai sewa harian benar-benar cair +Rp70.000.",
+      "Arc dan event tulisannya kerasa manusiawi dan lokal: proyek kasir Pak Hendra dari tawaran Rp300.000 naik jadi revisi struk WA Rp550.000 lalu dilunasi penuh, Mas Riko dan Ibu Kos kasih proyek Rp220.000, reimbursement sisa cuti kantor lama cair Rp280.000, bazar sembako murah, nasi bungkus Jumat Berkah, Si Oren kucing kosan yang bikin mood naik, sampai tawaran kerja palsu minta biaya seragam Rp150.000.",
+      "Jalur karier dan keluarga dua-duanya kerasa ngasih hasil. Nyusun portofolio dua blok bikin status 'siap', hari ke-9 datang interview on-site pakai ongkos Rp60.000 langsung dapet offering Backend Developer Rp8.400.000 per bulan, dan telepon Ibu tiga kali plus kirim Rp500.000 buat cek lab nge-unlock lencana Anak Berbakti. Total gue kumpulin 7 dari 9 lencana termasuk Jalur Cepat HRD, Jagoan Freelance, dan On Fire.",
+      "Struk akhirnya transparan dan bikin pengen ngulang. Grade S, kas akhir Rp3.953.900, rincian 16 kali kerja harian (bersih Rp1.265.000), 10 kali tugas lepas, 1 kali ojol, total makan Rp1.100.000 dengan rincian Warteg 27 hari dan Hemat 3 hari, 2 kejutan mendadak, plus kode main 16 yang bisa dipakai buat ulang atau ngajak temen ngerasain sial yang sama."
+    ],
+    "cons": [
+      "Energi gampang banget habis dan pemulihannya lambat: tidur siang cuma +8, istirahat malam +5. Mulai hari ke-16 ritme gue jadi tidur pagi, kerja sore, istirahat malam terus, dan di hari ke-27 energi tinggal 11% sampai banyak kartu kerja yang redup. Kalau lo tipe yang gak sabaran, bagian ini kerasa grind banget.",
+      "Di laptop, layar judulnya kepotong: tulisan gede 'Pesangon' melewati tepi kanan kartu (di HP malah utuh dan rapi). Terus kartu event dan pilihan keputusan seringnya ada di bawah layar, jadi lo harus scroll dulu buat lihat pilihan lengkap.",
+      "Beberapa aturan kurang dijelasin di layar. Portofolio yang udah 'siap' tiba-tiba ke-reset habis gue kirim lamaran lewat papan lowongan di hari ke-3, jadi gue harus nyusun ulang dua blok di hari ke-4 tanpa warning yang jelas. Peluang interview on-site juga cuma ditulis 'peluang lebih kuat' tanpa persentase, dan efek samping Hemat Ekstrem nggak kelihatan di tombolnya, baru muncul di catatan malam kalau udah kelewatan.",
+      "Faktor keberuntungan seed lumayan ngaruh. Run pertama gue kebetulan mulai di bulan Maret dan di Hari 1, tepat setelah bayar kos, langsung kena kartu Lebaran; milih mudik aja bikin Rp1.000.000 amblas sebelum sempat kerja. Plus hasil interview ada undiannya, jadi bisa aja udah bayar ongkos Rp60.000 dan nyusun portofolio tapi ujungnya cuma dapet email penolakan atau diminta tugas tambahan."
+    ],
+    "bestFor": "Cocok banget buat anak rantau, pekerja yang lagi hitung-hitungan sisa gaji, atau siapa pun yang pernah ngerasain mepet di tanggal tua dan mikir dua kali sebelum checkout kopi. Sekali main 30 hari kerasa kayak simulasi hidup yang relate parah, belum lagi kalau lo ngulang buat ngejar Grade S atau nyoba Skenario Tabungan Tipis. Tapi kalau lo nyari aksi cepat atau hiburan lima menit tanpa mikir nominal, mending skip dulu.",
+    "deviceVerdict": {
+      "mobile": "Juara di HP: portrait, tombol gede, HUD energi, Target H30, token, dan kondisi Ibu kebaca jelas, layar judulnya juga utuh dan rapi.",
+      "desktop": "Enak buat baca grid kerja dua kolom dan struk akhir yang panjang, tapi judul di layar awal kepotong dan beberapa pilihan event perlu scroll dulu.",
+      "notes": "Gue tamatin 30 hari penuh di HP dan laptop. Di HP, semua tombol kegiatan bisa dijangkau satu jempol, ilustrasi kamar dan kartu pilihan tampil lega, dan pas energi drop warning merahnya langsung kelihatan di atas layar. Di laptop, ruang pandangnya lebih lega buat lihat rincian struk dan daftar kerja berdua kolom, cuma bagian judul pembuka sama kartu keputusan yang panjang agak kurang enak karena kepotong tepi layar dan harus di-scroll. Loading awal dua-duanya cepet, habis itu semua klik kerasa responsif."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/pesangon/01-start.png",
+        "caption": "Layar judul Pesangon di HP: kamar kos malam dengan lampu telanjang, kipas jadul, dan tombol 'Mulai Bulan 1' yang gede."
+      },
+      {
+        "src": "./assets/reviews/pesangon/02-early.png",
+        "caption": "Hari ke-3 pagi: Momentum 4x nyala, tawaran kerja harian sekitar, opsi narik ojol, dan tugas lepas udah antre di tab Kerja."
+      },
+      {
+        "src": "./assets/reviews/pesangon/03-midgame.png",
+        "caption": "Hari ke-14, Pak Hendra nawarin revisi kasir struk WA: ambil Rp550.000 (nambah 1 blok, -8 energi) atau tetap Rp300.000."
+      },
+      {
+        "src": "./assets/reviews/pesangon/04-crisis.png",
+        "caption": "Hari ke-27 siang, energi tinggal 11%, token listrik 6 kWh, dan gue mulai Hemat Ekstrem Rp20.000 buat napas sampai H30."
+      },
+      {
+        "src": "./assets/reviews/pesangon/05-ending.png",
+        "caption": "Hari ke-30 tutup buku: LULUS BULAN 1 + DAPAT KERJA BARU!, kas akhir Rp3.953.900, sisa setelah perpanjang kos Rp2.553.900."
+      }
+    ]
+  },
+  "larirun": {
+    "reviewedAt": "2026-12-17",
+    "verdict": "Endless runner satu tombol yang bikin gue balik lagi delapan kali cuma buat ngejar rekor 562 m, walau ujungnya selalu tamat gara-gara atap yang agak kejauhan.",
+    "summary": "Layar pembuka LariRun langsung manis banget: langit pastel Jakarta, Monas, layangan nyangkut di kabel, dan gerobak bakso lengkap sama segitiga peringatan di bawah jajaran atap rumah ber-AC plus jemuran. Judulnya 'The city is moving. So are you.' dengan tombol 'Let's run' sama 'Warung · 0 coins', terus di pojok ada 'Travel log · 1/74 areas'. Begitu masuk, HUD-nya nunjukin jarak, personal best, koleksi huruf JAKARTA, dan koin. Belum main udah kerasa vibes sore-sore di kampung atas, bukan endless runner neon yang teriak-teriak nyari perhatian.\n\nGue jalanin 8 run penuh di HP landscape, semuanya tamat alami dengan jarak 324 sampai 562 m dan 4 sampai 14 koin per run. Totalnya 65 koin, cukup buat beli Batik shirt 60 koin di Warung, terus gue pakai. Rute Jakarta-nya lumayan kaya buat sesi segini: mulai dari atap kampung, lompat ke atap yang lebih tinggi, turun ke jalan dengan ruko 'KOPI PAGI', 'RUMAH ROTI', sampai 'WARMINDO', dan ada juga bangunan yang dalamnya kayak warung lengkap sama meja dan stoples kerupuk. Momen paling nempel buat gue pas di 179 m karakter lagi melayang di celah atap sementara tandon air biru bertanda segitiga peringatan udah nongol di depan, dan di 538 m gue lari di trotoar yang ada koin berderet di depan toko-toko.\n\nYang bikin nagih tuh rasa penasaran setelah tamat: layar ringkasan langsung nunjukin jarak, huruf JAKARTA yang kekumpul, koin, dan selisih lawan rekor ('86 m to beat your best' atau 'New best! +62 m'), terus ada 'Retry this route' yang pengen banget gue pencet lagi. Percobaan pertama gue bahkan cuma 43 m karena nyeruduk gerobak bakso, jadi perjalanan dari 43 m sampai 562 m itu kerasa banget upgrade feel-nya walaupun Warung-nya sendiri cuma jual outfit kosmetik.",
+    "gameplayLoop": "Kontrolnya cuma satu: tap layar atau Space buat lompat, tahan sekitar 0,2 detik buat lompat tinggi penuh, lepas cepat buat low jump (tutorialnya juga ngasih tau 'Tap & release · low jump' lalu 'Hold · jump higher'). Rintangan yang langsung matiin run ada rambu segitiga: gerobak bakso 'BAKSO', tandon air biru, sampai motor. Yang cuma bikin melambat ditandai bulatan '−' kayak tempat sampah, peti, atau genangan; tiap kena toast 'OOPS! -30% SPEED' gue langsung mikir apakah kecepatan bakal balik normal sebelum celah berikutnya.\n\nPlatform sambung-menyambung dengan celah dan beda ketinggian. Lompatan penuh sekitar 0,8 detik, jadi kalau lompatnya kecepetan dikit lo bisa mendarat pas di ekor gerobak bakso dan tetap dihitung nabrak; gue ngalamin sendiri mati di 43 m gara-gara gerobak bakso, di percobaan lain kena tandon air dan motor. Di 8 run penuh sesi ini, semuanya tamat dengan pesan yang sama: 'That roof was a little too high.' karena gagal naik ke atap yang lebih tinggi setelah jalanan. Habis tamat ada ringkasan jarak, koleksi 'JAKARTA 1/7 · 9 coins', tips singkat kayak 'Jump a little earlier.', plus 'Retry this route' buat ngulang rute yang sama.\n\nKoin kebuka otomatis sambil lari di jalur koin setelah sekitar 120 m, sedangkan huruf JAKARTA butuh lompat pas di bawah papan hurufnya (gue sempat dapet 'JAKARTA · 1/7' dan toast-nya). Koin numpuk antar run, lalu di Warung ada 7 outfit: Coral tee gratis, Batik shirt 60, Merah Putih 120, Teal jersey 120, Songket gold 250, Night runner 300, dan Golden runner 1.500 koin. Semuanya kosmetik dengan preview animasi, tombolnya 'Buy · 60' kalau koin cukup, 'Wear' kalau udah punya, 'Wearing' kalau lagi dipakai. Karena speed naik terus dari pelan sampai kerasa ngebut dan pola rintangan mulai kebaca setelah beberapa run, motivasi mainnya lebih ke ngejar personal best, nomplok huruf JAKARTA, dan ngelengkapin outfit.",
+    "pros": [
+      "Latar Jakarta-nya detal dan konsisten: Monas, layangan di kabel, gerobak bakso 'BAKSO', tandon air biru, sampai deretan ruko 'KOPI PAGI', 'RUMAH ROTI', 'WARMINDO' dengan koin berderet di trotoarnya.",
+      "Kontrol satu tombol yang gampang dipelajari tapi ada kedalaman: tahan buat lompat tinggi, lepas cepat buat low jump, dan di landscape seluruh layar bisa disentuh buat lompat tanpa nyari tombol.",
+      "Loop-nya enteng dan cepat diulang: 8 run penuh gue kelar dalam sekitar 4 menitan, ringkasan gagalnya jelas ('That roof was a little too high.', 'Hit the water tank. Jump a little earlier.') dan 'Retry this route' bikin penasaran.",
+      "Koin dan huruf JAKARTA ngasih alasan balik lagi: dari 65 koin gue bisa beli Batik shirt 60 koin, preview-nya langsung ganti karakter jadi batik sogan cokelat-emas, dan sisa 5 koin keliatan di Warung.",
+      "Pilihan opsinya ramah: Less motion, Sound on/off, Full screen, Travel log 1/74 areas, Daily route, dan Warung-nya sama sekali nggak minta duit asli."
+    ],
+    "cons": [
+      "Jump physics-nya kerasa 'committed': momentum di udara nggak bisa dibatalin, dan lompatan yang agak kebablasan bisa mendarat pas di ekor gerobak bakso lalu tetap kehitung nabrak. Buat pemain baru mesti nabrak beberapa kali dulu biar ngerti ritmenya.",
+      "Speed scaling-nya bikin gap naik-turun atap jadi keras: 8 dari 8 run gue tamat gara-gara 'That roof was a little too high.' setelah gagal ancang-ancang ke atap yang lebih tinggi. Kena 'OOPS! -30% SPEED' juga bikin kecepatan balik normalnya kerasa lama, jadi timing celah berikutnya gampang meleset.",
+      "Portrait di HP kurang enak buat main: game-nya cuma dapet kotak sekitar 390x219 di tengah layar dengan ruang gelap gede di atas-bawah, HUD mepet-mepet, tombol JUMP di pojok kanan bawah, dan ada tulisan 'More room to run: turn your phone sideways.'.",
+      "Replay depth-nya tipis kalau lo bukan pemburu skor: Warung cuma jual outfit kosmetik, nggak ada upgrade kecepatan, nyawa, atau item yang ngubah gameplay. Setelah 8 run pola gerobak, tandon, tempat sampah, dan celah atap mulai kebaca, dan motivasi sisanya cuma rekor, huruf JAKARTA (baru 1/7), plus koleksi travel log 1/74."
+    ],
+    "bestFor": "Cocok buat lo yang pengen game satu jari buat nunggu antrean atau ngopi sore, apalagi kalau suka ngejar personal best dan koleksi outfit lokal kayak batik. Skip dulu kalau lo nyari endless runner dengan upgrade mekanik atau variasi mode yang dalam, karena di sini semua koin cuma buat gaya dan tantangan utamanya ya timing lompat sama rekor.",
+    "deviceVerdict": {
+      "mobile": "Wajib landscape biar lega dan enak dimainin; portrait cuma dapet kotak kecil di tengah layar, tapi malah lebih enak buat lihat daftar Warung.",
+      "desktop": "Enak di laptop pakai Space atau panah atas, tahan buat lompat tinggi; tombol Pause di pojok atas gampang dijangkau.",
+      "notes": "Gue coba di Chrome dengan emulasi sentuh HP: landscape 844x390 dan portrait 390x844. Di landscape semuanya kebaca jelas, tombol Let's run, Warung, Sound on, Less motion, Full screen, dan Privacy gede-gede, dan tap di mana aja pas lari langsung lompat. Di portrait layarnya nggak kepotong ke samping, tapi game-nya nyempil jadi kotak kecil di tengah dengan ruang kosong gelap gede, tulisan saran muter HP ke samping, dan tombol JUMP di kanan bawah; gue sempat mulai run di portrait dan tetep jalan sampai game over di 43 m. Loading awal sekitar 6 detikan dan nggak ada error yang nongol. Warung di landscape dialognya kecil jadi cuma kelihatan 2 outfit sekaligus; di portrait malah 6 outfit kelihatan sekaligus. Beli Batik shirt 60 koin dari saldo 65, tombolnya langsung berubah jadi 'Wearing' dan preview-nya pindah ke batik."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/larirun/01-title.png",
+        "caption": "Layar pembuka LariRun di HP landscape: langit pastel Jakarta, Monas, layangan, gerobak bakso bertanda segitiga peringatan, plus tombol 'Let's run' dan 'Warung · 0 coins'."
+      },
+      {
+        "src": "./assets/reviews/larirun/02-run-early.png",
+        "caption": "Baru mulai lari di atap: HUD jarak 18 m, huruf JAKARTA belum kekumpul, di depan ada tempat sampah bertanda 'slows you' dan gerobak bakso dengan rambu peringatan."
+      },
+      {
+        "src": "./assets/reviews/larirun/03-obstacles.png",
+        "caption": "Di 179 m, karakter lagi melayang di celah atap sementara di depan sudah nongol tandon air biru dengan segitiga peringatan; koin yang kekumpul baru 4."
+      },
+      {
+        "src": "./assets/reviews/larirun/04-gameover.png",
+        "caption": "Ringkasan setelah tamat di 562 m: 'That roof was a little too high.', JAKARTA 0/7 dengan 14 koin, dan rekor baru +62 m, berlatar deretan ruko KOPI PAGI sampai WARMINDO."
+      },
+      {
+        "src": "./assets/reviews/larirun/05-warung.png",
+        "caption": "Dialog Warung versi portrait: preview karakter pakai Batik shirt yang baru dibeli 60 koin, sisa saldo 5 koin, dan daftar outfit lain mulai Merah Putih 120, Teal jersey 120, Songket gold 250, sampai Night runner 300."
+      }
+    ]
+  },
+  "nonoindo": {
+    "reviewedAt": "2026-12-17",
+    "verdict": "Nonoindo itu nonogram rasa Indonesia: awalnya kelihatan kayak teka-teki angka biasa, tapi pas gambar Telur Balado dan Bakso kebuka satu per satu, gue malah betah ngisi kotak sampai dua puzzle kelar (padahal niatnya cuma coba bentar).",
+    "summary": "Begitu kebuka, Nonoindo langsung nampilin layar judul yang cakep banget: langit senja Jakarta gradasi ungu ke oranye, Monas belah matahari kuning raksasa, bus TransJakarta lewat di jalan, gerobak kaki lima lengkap sama gambar bakso, sate, dan es, terus ada ojol berbaju hijau nyelonong di kanan (plus asap yang naik dari panci gerobak). Judul 'NONO INDO' warna kuning pixel dengan bayangan merah bikin gue inget game flash jadul yang bagus. Sayangnya pas pertama buka semua tombol masih bahasa Inggris (CONTINUE, + NEW, OPTIONS), jadi gue sempat mikir ini game impor. Ternyata di menu Opsi ada pilihan Bahasa Indonesia, dan setelah sekali tap semua langsung berubah jadi Lanjut, Baru, Opsi, Cara Main, sampai caption puzzle ikut diterjemahin. Baru deh kerasa rumahnya: 'Tiga sendok sambal dulu, baru boleh ngaku kuat' buat Bakso, 'Belum Lebaran kalau belum ada yang nanya kapan nikah' buat Ketupat.\n\nSebelum masuk papan, gue sempatin baca 'Cara Main' yang isinya enam halaman interaktif dengan contoh papan 5x5, dari cara baca angka, bedain Isi dan Silang, sampai sistem medali. Habis itu milih kategori Kuliner di antara sepuluh pack (Kuliner, Jajanan & Buah, Hewan, Alam & Tumbuhan, Landmark, Budaya, Musik, Transportasi, Sehari-hari, Perayaan), masing-masing isi 20 puzzle, jadi totalnya ada 200 puzzle campuran 10x10 dan 15x15. Di halaman pertama Kuliner ada Puzzle 1 Telur Balado (Mudah), Puzzle 2 Bakso (Mudah), Puzzle 3 Ketupat (Sedang), Puzzle 4 Sate (Sedang), sama Puzzle 5 Cabai (Sulit), terus mulai Puzzle 6 Kerak Telor ukurannya naik jadi 15x15. Gue niatnya cuma nyoba satu puzzle, eh malah nelen Telur Balado (0:27, Emas) dan Bakso (0:28, Emas) sekaligus. Pas Telur Balado kelar dan berubah jadi pixel art kuning telur oranye di atas sambal merah dengan latar hijau, gue beneran senyum sendiri; Bakso juga gak kalah lucu, mangkok bakso dengan uap dan kotak-kotak sambal merah. Setelah itu gue lanjut buka Ketupat yang udah naik ke level Sedang dan mulai ngisi separuh atasnya, penasaran mau lihat belah ketupatnya jadi.",
+    "gameplayLoop": "Intinya nonogram klasik: pakai angka di tepi baris dan kolom buat nebak kotak mana yang terisi. Kontrolnya dua tombol gede di bawah papan, Isi (kuning dengan centang) dan Silang (biru tua); bisa tap satu kotak atau geser jari sepanjang baris atau kolom buat ngisi banyak kotak sekaligus. Di HP, drag-nya kerasa enak dan ngikutin garis lurus, jadi ngisi baris penuh kayak Telur Balado baris paling bawah (angka 10) cepet banget. Kalau satu baris atau kolom udah cocok sama petunjuknya, sisa kotak kosongnya otomatis dikasih silang merah dan angka petunjuknya meredup, jadi kita gak perlu nandain X manual semua (di tengah puzzle Telur Balado ada 30 silang yang muncul otomatis tanpa gue sentuh tombol Silang). Angka di tepi papan juga bisa diketuk buat ngunci baris atau kolom; gue cobain di baris ketiga dan baris yang dikunci langsung fokus. Kalau salah isi, tinggal tekan Urungkan; gue sempat tes isi kotak asal lalu Undo dan papannya balik bersih.\n\nTombol bantuannya lengkap: Urungkan, Ulang, Petunjuk, sama Periksa. Petunjuk ngisi satu kotak dari tepi dan Periksa nandain kotak yang salah; dua-duanya cuma bisa dipakai sekali per puzzle, dan kalau lo selesai tanpa bantuan medalnya Emas, satu bantuan Perak, dua bantuan Perunggu (Ulang ngembaliin jatah bantuannya). Timer mulai jalan dari 0:01 begitu papan kebuka dan gak ada pause, tapi cuma ngaruh ke rekor waktu, bukan bikin gagal. Buat yang suka tantangan, di halaman koleksi tiap kategori ada 20 puzzle dibagi 3 halaman dengan badge Mudah, Sedang, dan Sulit; puzzle yang belum selesai masih tanda tanya, yang udah kelar langsung nampilin thumbnail pixel art-nya plus medali dan rekor waktu. Begitu satu puzzle selesai, muncul tombol 'Lanjut' yang langsung buka puzzle berikutnya, dan progres papan yang belum kelar juga kesimpen di browser, jadi gue gak takut kehilangan separuh Ketupat yang udah keisi.",
+    "pros": [
+      "Pixel art hasil puzzle-nya beneran lucu dan khas: Telur Balado muncul lengkap sama kuning telur, sambal merah, dan latar hijau; Bakso muncul dengan uap dari mangkok plus kotak sambal merah. Caption-nya juga deadpan lokal banget.",
+      "Kontrol sentuhnya enak buat main di HP: drag satu baris ngisi banyak kotak sekaligus, silang otomatis muncul buat sisa kotak yang udah pasti kosong, dan ketuk angka petunjuk bisa ngunci baris atau kolom.",
+      "Tombol bantuannya komplit dan adil: Isi, Silang, Urungkan, Ulang, Petunjuk, Periksa. Gue sempat salah isi lalu Urungkan, dan bisa dapet Emas di Telur Balado (0:27) sama Bakso (0:28) tanpa bantuan.",
+      "Isinya banyak: 10 kategori masing-masing 20 puzzle (total 200), ada papan 10x10 dan 15x15, badge Mudah/Sedang/Sulit, plus koleksi 3 halaman yang nampilin thumbnail pixel art setelah puzzle kelar.",
+      "Ada Opsi Bahasa Indonesia (sekali tap semua label dan caption ikut terjemah), pilihan lagu latar kayak Anak, Nusantara, Piano, R&B, Pop, atau Acak, dan progres otomatis kesimpen di browser tanpa perlu login."
+    ],
+    "cons": [
+      "Default-nya bahasa Inggris, jadi pertama buka tombolnya CONTINUE, + NEW, OPTIONS dan kategorinya FOOD. Buat game yang namanya Nonoindo dan caption-nya lucu-lucu berbahasa Indonesia, agak sayang aja kalau pemain baru gak sadar ada pilihan Bahasa Indonesia di menu Opsi.",
+      "Kotak papan di HP agak mepet buat jempol gede: di papan 10x10 masih lumayan (sekitar 31 piksel di layar HP portrait), tapi papan 15x15 yang mulai muncul di Puzzle 6 kotaknya cuma sekitar 21-22 piksel, rawan misclick ke kotak sebelah. Kurva kesulitannya juga agak loncat dari 10x10 ke 15x15 di Puzzle 6, jadi siap-siap jempol lebih hati-hati.",
+      "Timer langsung jalan dari 0:01 begitu papan kebuka dan gak bisa di-pause. Karena gak bikin kalah sih masih chill, tapi buat yang pengen santai tanpa dikejar angka, ngeliat timer terus naik di pojok kanan agak bikin gugup.",
+      "Tombol Isi dan Silang harus di-toggle manual. Kalau habis pakai Silang terus lupa balik ke Isi, tap kotak yang pengen diisi malah bikin tanda X (gue sempat waspada karena tombol aktifnya kuning, tapi tetep gampang kelewat kalau lagi fokus). Auto-cross lumayan nutupin kekurangan ini."
+    ],
+    "bestFor": "Cocok buat yang suka nonogram atau teka-teki logika santai tapi pengen tema lokal yang bikin senyum, enak dicicil di HP portrait sambil rebahan atau dengerin podcast. Kurang cocok kalau lo gampang bete ngitung petunjuk atau kesel sama timer yang jalan terus dan kotak kecil di papan 15x15.",
+    "deviceVerdict": {
+      "mobile": "Paling pas di HP portrait, drag jari di papan; 10x10 enak, 15x15 butuh jempol kecil atau hati-hati",
+      "desktop": "Bisa dimainkan di laptop, tapi kanvasnya jadi kolom portrait sempit di tengah dengan sisi biru lega",
+      "notes": "Gue mainin full di HP portrait sampai Puzzle 3. Layar judulnya nempel penuh dengan senja Jakarta dan Monas, tombol Lanjut/Baru/Opsi gede dan gak ada yang kepotong; pas masuk papan, tombol Isi/Silang/Urungkan/Ulang/Petunjuk/Periksa gampang dijangkau jempol dan drag satu baris kerasa smooth. Karena rasio game-nya 9:16 sementara layar HP jaman sekarang lebih jangkung, ada bidang biru kosong di atas dan bawah (kelihatan di screenshot). Di laptop tampilannya jadi kolom portrait sempit di tengah dengan area biru lebar di kiri-kanan; tetep jalan pakai mouse atau touch, tapi layar sentuh di HP jelas lebih enak buat drag. Loading awal cepet, gak ada kendala, dan progres puzzle yang belum selesai aman kesimpen di browser."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/nonoindo/01-title.png",
+        "caption": "Layar judul Nonoindo pas pertama kebuka (masih bahasa Inggris): senja Jakarta, Monas, bus TransJakarta, gerobak kaki lima, dan ojol lewat."
+      },
+      {
+        "src": "./assets/reviews/nonoindo/02-stage-select.png",
+        "caption": "Halaman Koleksi Kuliner 0/20 setelah ganti bahasa ke Indonesia: sembilan puzzle per halaman dengan badge Mudah, Sedang, Sulit, dan ukuran 10x10 atau 15x15."
+      },
+      {
+        "src": "./assets/reviews/nonoindo/03-puzzle-mid.png",
+        "caption": "Lagi ngerjain Puzzle 1 Telur Balado: 38 kotak udah keisi, silang merah muncul otomatis, baris dan kolom terakhir yang disentuh disorot kuning, timer udah jalan 0:18."
+      },
+      {
+        "src": "./assets/reviews/nonoindo/04-puzzle-solved.png",
+        "caption": "Selesai! Telur Balado kebuka jadi pixel art kuning telur di atas sambal merah, dapat medali Emas dan rekor 0:27 plus konfeti."
+      },
+      {
+        "src": "./assets/reviews/nonoindo/05-next-level.png",
+        "caption": "Lanjut ke Puzzle 3 Ketupat yang naik ke level Sedang; separuh atas papan udah keisi dan mulai membentuk belah ketupat, timer jalan 0:15."
+      }
+    ]
+  },
+  "deck-of-prosperity": {
+    "reviewedAt": "2026-12-17",
+    "verdict": "Balatro versi properti Indonesia: ngitung Two Pair, Flush, sama Full House pakai nama kayak Pondok Indah dan Blok M, terus ngumpulin Orang Dalam sampai skor meledak jutaan. Sekali run langsung tembus 8 pasar, dan sialnya jadi pengen main lagi.",
+    "summary": "Pas buka Deck of Prosperity di HP landscape, gue langsung disambut pemandangan sawah, rumah joglo, sama logo gunungan yang bikin rasanya kayak buka game lokal beneran, bukan skin Indonesia tempelan. Di layar utama gue pilih kesulitan Pasar (target normal) dan Azah si Ahli hitung cepat, terus mulai run. Meja hijaunya rapi, kartu asetnya dilukis detail, dan begitu \"Deal pasar pertama\" diklik, gue udah dihadapin Pasar 1 dari 8 dengan target 700 gara-gara event Musim Hujan. Vibes-nya perpaduan Balatro sama monopoli properti Indonesia yang kebetulan cocok banget.\n\nRonde pertama langsung ngasih gambaran kalau gamenya butuh mikir: aset Hunian lagi libur karena Musim Hujan, jadi gue buang kartu tiga kali dulu buat nyari pola. Dapet Two Pair 750, lanjut Pair 270, Two Pair 285, Two Pair 450, total 1.755 dari target 700. Masuk Pasar Bersama, modal $9 gue beliin Kolektor Ruko ($5) dan buat Renov Menteng ($4). Ronde 2 masih Musim Hujan, tapi kali ini gue dapet Full House 4.785 dari kombinasi Pondok Indah, PIK, Bandara Soekarno-Hatta, dan kawan-kawan, ditutup total 8.745. Ronde 3 event Penataan Kawasan ngebuang tiga aset acak, eh malah dapet Straight 13.204 dan Flush 4.564, total 26.700. Di titik itu gue udah mikir \"oh, ini bisa tamat\".\n\nDan bener aja, setelah Kolektor Ruko, Pak Notaris, Kak Naya Niaga, Bu Rani Hunian, Ibu Mira Hunian, Mbak Sasa Energi, sampai Mas Arif Karya masuk jadi Orang Dalam, skornya meledak. Di ronde 4 (Perawatan Jaringan, target 2.590) gue main Flush 993.591 terus Flush 1.610.303 dalam satu pasar, dan ronde-ronde setelahnya tinggal formalitas sampai skor run berakhir di 6.351.897 dengan layar kemenangan \"Negara naik bareng kamu.\" Jujur, tiga ronde awal kerasa tegang dan seru, tapi begitu combo multiplier nyambung, empat pasar terakhir jadi kurang ada lawan. Tetep nagih buat main ulang pakai mentor Abah atau naikin ke Kelas Berat.",
+    "gameplayLoop": "Loop-nya deck-building roguelike standar Balatro: tiap pasar lo dikasih 8 kartu aset dari kategori Hunian, Komersial, Industri & Inovasi, atau Infrastruktur Publik dengan rank 2 sampai As. Lo pilih 1 sampai 5 kartu, dan polanya dihitung kayak poker: Pair, Two Pair, Three of a Kind, Straight, Flush, Full House, sampai Four of a Kind. Chip dari rank kartu dikali multiplier pola, lalu ditambah efek Orang Dalam. Tiap pasar lo punya jatah 4 tangan dan 3 kali buang, dan target harus tembus sebelum tangan habis. Event pasar tiap ronde ngubah aturan, tapi permainannya adil karena target biasanya ikut turun: Musim Hujan bikin aset Hunian libur dan target Pasar 1 jadi 700, Rute Bergilir cuma ngitung chip ganjil dengan target ronde 8 cuma 6.680, Perawatan Jaringan matiin Infrastruktur dengan target ronde 4 cuma 2.590.\n\nBegitu target tembus, lo dibayar dan masuk Pasar Bersama. Di situ modal dipakai buat ngajak Orang Dalam (maksimal 7 slot), beli aset upgrade +8 chip, Renov aset permanen, jual aset +$1 buat ngecilin dek, beli alat pasar (slot 0/2), atau Acak ulang lapak ($2). Orang Dalam-nya beneran ngasih keputusan seru: Kolektor Ruko ngasih ×1,5 multiplier per aset Komersial, Kak Naya Niaga ×2 per aset Komersial, Pak Notaris ×1,5 flat, dan semuanya masih punya core ×1,39. Begitu dua tiga efek Komersial numpuk, Flush yang tadinya cuma ribuan bisa jadi ratusan ribu sampai jutaan. Di run gue, alat pasar gak sempet kepake karena modal selalu habis buat Orang Dalam dan Renov, jadi slot 0/2 itu lebih kayak rencana cadangan kalau lagi mepet.\n\nUrutan satu run-nya 8 pasar, dan tiap ronde makin susah di atas kertas (target normal Pasar dari 2.800 sampai 26.700 sebelum dikali faktor event), tapi skor lo juga naik eksponensial. Ada auto-save di browser dan menu \"Lanjut ronde\" kalau gak sengaja nutup tab, plus pilihan Jalanan (target 62%), Pasar (target normal), Kelas Berat (250%), dan dua mentor, Abah sama Azah, yang komentarnya nyambung sama situasi meja. Buat gue pribadi, momen paling nagih ada di ronde 2 sampai 4 waktu nyusun Full House, Straight, sama Flush dari kartu yang acak, terus liat angka skor naik drastis pas satu Flush kena semua multiplier.",
+    "pros": [
+      "Tema properti Indonesianya kerasa banget dan konsisten: gue mainin aset kayak Pondok Indah, PIK, Bandara Soekarno-Hatta, Blok M, Malioboro, Braga Bandung, Whoosh, MRT Jakarta, sampai Jaringan Serat Nusantara, lengkap dengan kategori warna Hunian, Komersial, Industri & Inovasi, dan Infrastruktur Publik.",
+      "Event pasar bikin tiap ronde beda dan gak monoton: Musim Hujan, Penataan Kawasan, Perawatan Jaringan, Jam Sibuk, sampai Rute Bergilir, dan tiap event ngasih kompensasi target lebih rendah jadi kerasa challenge, bukan hukuman RNG doang.",
+      "Sistem Orang Dalam di Pasar Bersama bikin combo-nya addictive: Kolektor Ruko, Kak Naya Niaga, Pak Notaris, Bu Rani Hunian, Ibu Mira Hunian, Mbak Sasa Energi, Mas Arif Karya, dan efek Komersial dobel di Flush sempat bikin skor 993.591 lalu 1.610.303 di ronde 4.",
+      "Satu run punya kurva lengkap dan ending yang memuaskan: dari ronde 1 yang harus buang kartu tiga kali buat Two Pair 750, Full House 4.785 di ronde 2, Straight 13.204 di ronde 3, sampai layar \"Negara naik bareng kamu\" dengan skor run 6.351.897 dan tombol \"Main lagi\".",
+      "Komentar mentor Azah pas main kerasa hidup (\"Mulai dari yang paling nendang.\", \"Skor bagus. Nikmati sebentar, terus lanjut.\") dan meja hijau plus ilustrasi kartunya enak dilihat di HP landscape tanpa bikin cepat bosan."
+    ],
+    "cons": [
+      "Di HP wajib landscape. Kalau buka portrait cuma muncul layar \"Rotate to play\", jadi lo harus muter HP dulu; main di HP tetap enak setelah diputer, tapi buat yang sukanya rebahan portrait ini agak ribet.",
+      "Di layar HP landscape yang mepet, nama aset panjang kepotong di kartu (misalnya \"Braga Bandun...\" atau \"Kota Baru Parahyangan\" yang turun baris), dan info meja lumayan padat: target, event, bubble mentor, Orang Dalam, plus tangan 8 kartu harus muat semua. Rank dan warna kategori masih kebaca, tapi nama lengkap aset kadang perlu di-inspect.",
+      "Balance-nya meledak setelah 3-4 Orang Dalam: di ronde 4 skor gue udah 2.610.721 padahal target cuma 2.590, dan ronde 5 sampai 8 tinggal nunggu tangan habis. Empat pasar terakhir jadi kurang tegang, beda sama ronde 1 sampai 3 yang beneran butuh mikir pola dan buang kartu.",
+      "Istilah ekonominya lumayan banyak di awal: \"Tembus\", \"Orang Dalam\", \"Inti ×1,39\", \"Renov\", \"Jual +$1\", \"Kelas/Rank\", dan penjelasan cara mainnya cuma tiga poin singkat, jadi pemain baru mungkin perlu satu dua ronde buat nyambungin semuanya."
+    ],
+    "bestFor": "Cocok banget buat yang ngidam Balatro atau deck-building roguelike tapi pengen tema properti Indonesia yang deket sama nama tempat sehari-hari, dan lo nyaman main di HP landscape. Skip dulu kalau cuma bisa atau cuma mau main portrait, atau kalau lo nyari game yang susahnya konsisten sampai ronde akhir karena setelah beberapa Orang Dalam skornya gampang meledak.",
+    "deviceVerdict": {
+      "mobile": "Bisa dan enak setelah diputer ke landscape; di 844x390 semua tombol utama kepake, cuma nama aset panjang di kartu suka kepotong.",
+      "desktop": "Belum gue coba buat sesi ini karena fokus main di HP landscape, tapi dengan kartu yang detail dan meja yang butuh ruang baca, layar laptop kemungkinan lebih nyaman buat inspect aset dan milih Renov.",
+      "notes": "Gue main satu run penuh 8 pasar di HP landscape 844x390 mode touch, pilih kesulitan Pasar dan mentor Azah. Layout meja, Pasar Bersama, sampai layar kemenangan rapi dan gak ada tombol yang ketutup. Run tersimpan otomatis di browser dan ada tombol \"Lanjut ronde\" di menu utama."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/deck-of-prosperity/01-title.png",
+        "caption": "Layar utama: pilih kesulitan Pasar, mentor Azah (Ahli hitung cepat), lalu \"Mulai main\"."
+      },
+      {
+        "src": "./assets/reviews/deck-of-prosperity/02-pasar-1.png",
+        "caption": "Pasar 1 dari 8: event Musim Hujan bikin aset Hunian libur, target turun ke 700, dan delapan kartu awal udah dibagi."
+      },
+      {
+        "src": "./assets/reviews/deck-of-prosperity/03-cards-play.png",
+        "caption": "Lima kartu dipilih buat Two Pair: panel \"Tangan ini\" langsung nunjukin hitungan 250 × 3 = 750 sebelum di-mainkan."
+      },
+      {
+        "src": "./assets/reviews/deck-of-prosperity/04-shop-or-pasar-2.png",
+        "caption": "Pasar Bersama setelah ronde 1 beres: modal $9, tiga tawaran Orang Dalam (Kolektor Ruko, Bu Tania Tata Ruang, Kak Naya Niaga), plus meja aset buat Renov atau Jual."
+      },
+      {
+        "src": "./assets/reviews/deck-of-prosperity/05-result.png",
+        "caption": "Layar kemenangan setelah 8 pasar tembus: \"Negara naik bareng kamu.\" dengan skor run 6.351.897 dan tombol Main lagi."
+      }
+    ]
+  }
+}

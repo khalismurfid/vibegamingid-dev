@@ -1,0 +1,125 @@
+[
+  {
+    "id": "life-of-salaryman",
+    "slug": "life-of-salaryman",
+    "title": "Life of Salaryman",
+    "tagline": "Lamar kerja, hadapi bos baru, dan bertahan sampai gajian di kantor Jakarta.",
+    "creatorName": "Mahran",
+    "creatorThreads": "@idnaffahamran",
+    "creatorUrl": null,
+    "sourceUrl": "https://www.threads.com/@idnaffahamran/post/DgpzdKdj-6_",
+    "playUrl": "https://lifeofsalaryman.com/play/",
+    "embedMode": "link",
+    "genres": [
+      "Simulasi"
+    ],
+    "mobileReady": true,
+    "aiTools": [
+      "Claude"
+    ],
+    "aiAssisted": true,
+    "inHouse": false,
+    "tipUrl": null,
+    "thumbnail": "https://lifeofsalaryman.com/icons/og-image.png",
+    "featured": true,
+    "addedAt": "2026-12-16",
+    "status": "listed"
+  },
+  {
+    "id": "pesangon",
+    "slug": "pesangon",
+    "title": "Pesangon",
+    "tagline": "Baru kena PHK. Bisa bertahan 30 hari sambil ngatur uang dan tenaga?",
+    "creatorName": "Olympus",
+    "creatorThreads": null,
+    "creatorUrl": null,
+    "sourceUrl": "./games/pesangon/index.html",
+    "playUrl": "./games/pesangon/index.html",
+    "embedMode": "link",
+    "genres": [
+      "Simulasi",
+      "Strategi"
+    ],
+    "mobileReady": true,
+    "aiTools": [],
+    "aiAssisted": true,
+    "inHouse": true,
+    "tipUrl": null,
+    "thumbnail": "./games/pesangon/assets/backgrounds/bg-kampung-night.jpg",
+    "featured": false,
+    "addedAt": "2026-12-16",
+    "status": "listed"
+  },
+  {
+    "id": "larirun",
+    "slug": "larirun",
+    "title": "LariRun",
+    "tagline": "Lari dari atap ke gang di Jakarta. Lompatin gerobak, motor, dan bola. Sejauh apa kamu bisa lari?",
+    "creatorName": "hensap",
+    "creatorThreads": null,
+    "creatorUrl": "https://hensap.itch.io/",
+    "sourceUrl": "https://hensap.itch.io/larirun",
+    "playUrl": "https://hensap.itch.io/larirun",
+    "embedMode": "link",
+    "genres": [
+      "Arcade"
+    ],
+    "mobileReady": true,
+    "aiTools": [],
+    "aiAssisted": true,
+    "inHouse": false,
+    "tipUrl": null,
+    "thumbnail": "https://img.itch.zone/aW1nLzI5ODc3Mjg1LnBuZw==/original/XEJA5D.png",
+    "featured": false,
+    "addedAt": "2026-12-16",
+    "status": "listed"
+  },
+  {
+    "id": "nonoindo",
+    "slug": "nonoindo",
+    "title": "Nonoindo",
+    "tagline": "Isi kotak sesuai petunjuk angka dan lihat gambar bakso, Monas, atau ondel-ondel muncul.",
+    "creatorName": "binjesoft (skel8ron)",
+    "creatorThreads": null,
+    "creatorUrl": "https://skel8ron.itch.io/",
+    "sourceUrl": "https://skel8ron.itch.io/nonoindo",
+    "playUrl": "https://skel8ron.itch.io/nonoindo",
+    "embedMode": "link",
+    "genres": [
+      "Puzzle"
+    ],
+    "mobileReady": true,
+    "aiTools": [],
+    "aiAssisted": true,
+    "inHouse": false,
+    "tipUrl": null,
+    "thumbnail": "https://img.itch.zone/aW1nLzMyMTMzMjY4LnBuZw==/original/iQAADh.png",
+    "featured": false,
+    "addedAt": "2026-12-16",
+    "status": "listed"
+  },
+  {
+    "id": "deck-of-prosperity",
+    "slug": "deck-of-prosperity",
+    "title": "Deck of Prosperity",
+    "tagline": "Susun kartu properti dan cari untung di delapan pasar yang terus berubah.",
+    "creatorName": "rzrizaldy",
+    "creatorThreads": null,
+    "creatorUrl": "https://rzrizaldy.itch.io/",
+    "sourceUrl": "https://rzrizaldy.itch.io/deck-of-prosperity",
+    "playUrl": "https://rzrizaldy.itch.io/deck-of-prosperity",
+    "embedMode": "link",
+    "genres": [
+      "Strategi"
+    ],
+    "mobileReady": true,
+    "aiTools": [],
+    "aiAssisted": true,
+    "inHouse": false,
+    "tipUrl": null,
+    "thumbnail": "https://img.itch.zone/aW1nLzI4NjkzODc3LnBuZw==/original/yX31Nm.png",
+    "featured": false,
+    "addedAt": "2026-12-16",
+    "status": "listed"
+  }
+]
